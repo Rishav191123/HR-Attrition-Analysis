@@ -1,4 +1,4 @@
-# HR-Attrition-Workforce-Analytics
+# HR-Attrition-Analysis
 
 ## 📊 HR Attrition & Workforce Analytics (MySQL)
 
@@ -47,6 +47,7 @@ Additional analysis covers age and gender (Q6), promotion gap (Q10), commute dis
 * `employees.dept_id` → `departments.dept_id`
 * `employees.job_level` → `salary_bands.job_level`
 * `exit_interviews.emp_id` → `employees.emp_id`
+* ![ER diagram](screenshots/er_diagram.png)
 
 Snapshot date: 2024-12-31. Each employee has at most one exit interview in this data.
 
@@ -122,8 +123,8 @@ HR-Attrition-Analysis/
 ├── sql/
 │   └── HR_Attrition_Full_Script.sql
 ├── presentation/
-│   ├── hr_attrition.pptx
-│   └── hr_attrition.pdf
+│   ├── HR_Attrition.pptx
+│   └── HR_Attrition.pdf
 ├── screenshots/
 │   └── (ER diagram, query outputs, charts)
 └── README.md
