@@ -160,6 +160,4 @@ HR-Attrition-Workforce-Analytics/
 
 This project helped me improve my skills in SQL joins, CTEs and window functions, views and stored procedures, indexing with EXPLAIN, data validation, and turning query results into business recommendations.
 
-## 👤 Author
 
-**Rishav Mangar**
