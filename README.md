@@ -118,7 +118,7 @@ Impact = group size × (current attrition − benchmark attrition) × 50% of the
 ## 📁 Repository Structure
 
 ```
-HR-Attrition-Workforce-Analytics/
+HR-Attrition-Analysis/
 ├── sql/
 │   └── HR_Attrition_Full_Script.sql
 ├── presentation/
