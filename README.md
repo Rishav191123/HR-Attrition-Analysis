@@ -120,20 +120,30 @@ Impact = group size × (current attrition − benchmark attrition) × 50% of the
 
 ```
 HR-Attrition-Analysis/
+│
+├── data/
+│   ├── departments.csv
+│   ├── employees.csv
+│   ├── exit_interviews.csv
+│   └── salary_bands.csv
+│
 ├── sql/
 │   └── HR_Attrition_Full_Script.sql
+│
 ├── presentation/
 │   ├── HR_Attrition.pptx
 │   └── HR_Attrition.pdf
+│
 ├── screenshots/
 │   └── (ER diagram, query outputs, charts)
+│
 └── README.md
 ```
 
 ## ▶️ How to Run
 
 1. Install MySQL 8.0 or later and MySQL Workbench.
-2. Create the `hr_attrition` database and load the four tables (`departments`, `employees`, `salary_bands`, `exit_interviews`).
+2. Create the `hr_attrition` database and load the four tables (`departments`, `employees`, `salary_bands`, `exit_interviews`) from the CSV files in the `data/` folder (in Workbench: right-click the table, then Table Data Import Wizard).
 3. Open `sql/HR_Attrition_Full_Script.sql` in MySQL Workbench.
 4. Run the sections in order (A to H). Section F adds the foreign keys and should be run only once, because running it again gives a duplicate constraint error.
 5. Run `SELECT COUNT(*)` on each table and check the counts against the dataset table above.
